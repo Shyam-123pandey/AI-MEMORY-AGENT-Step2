@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.gradle/
+.venv/
+venv/
+*.log
+.DS_Store
